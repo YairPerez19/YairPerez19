@@ -1,5 +1,6 @@
-<h1 align="center">Yair Pérez</h1>
-<p align="center"><code>Yxxyo_pb</code> · <code>Desarrollador web full stack</code> · <code>Estudiante de Desarrollo de Software · 7A</code></p>
+<img src="assets/hero.svg" width="100%" alt="Yair Pérez — Desarrollador web full stack. Retratos de Giyu Tomioka, Muichiro Tokito y Akaza escritos en glifos." />
+
+<p align="center"><code>Yxxyo_pb</code> · <code>Estudiante de Desarrollo de Software · 7A</code> · <code>Huamantla, Tlaxcala</code></p>
 
 <p align="center">
   <a href="https://yairperez19.github.io"><img src="https://img.shields.io/badge/Portafolio-0e0e10?style=for-the-badge&logo=github&logoColor=f4f4f5&labelColor=0e0e10" alt="Portafolio" /></a>
